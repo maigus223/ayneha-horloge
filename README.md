@@ -94,7 +94,7 @@ la plus haute qu'il propose.
 ## Version 1.1.0
 
 - Migration des glyphes AYNEHA vers le bloc plan 16 (U+10FF7C - U+10FFDD),
-  avec la police de transition `ayneha_pro.ttf` (ancienne et nouvelle plage).
+  avec la police `ayneha_pro.ttf` 4.0 (plage U+10FF7C-U+10FFDD).
   Le code est sûr pour les paires de substitution UTF-16 (inversion du texte
   du widget par points de code).
 - Ajout du bouton « i » et de la page de confidentialité.
